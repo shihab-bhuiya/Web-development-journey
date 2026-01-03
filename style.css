@@ -1,0 +1,10 @@
+*{
+    background-color: beige;
+    margin: 50px ;
+}
+.full-page{
+    background-color: antiquewhite;
+    border: black solid 5.5px;
+    padding: 3.2px;
+    text-align: center;
+}
